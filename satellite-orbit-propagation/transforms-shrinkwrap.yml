@@ -1,0 +1,12 @@
+---
+mappings:
+- alias: "/Semantic Architectures-53cd3e/Satellite Orbits/SatellitePositionHistory"
+  modes:
+  - "BUILD"
+  path: "/deprecated-field"
+  rid: "ri.foundry.main.dataset.82e2f0f9-7ec8-40c4-9623-b3e06d890d4b"
+- alias: "/Semantic Architectures-53cd3e/Satellite Orbits/SatelliteTLE"
+  modes:
+  - "READ"
+  path: "/deprecated-field"
+  rid: "ri.foundry.main.dataset.f0fabfde-cffd-4c3d-9a89-e25e3bd670ac"
