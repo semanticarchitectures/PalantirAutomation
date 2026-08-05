@@ -31,22 +31,30 @@ httpx=0.28.1=pyhd8ed1ab_0 @ noarch
 hyperframe=6.1.0=pyhd8ed1ab_0 @ noarch
 idna=3.18=pyhcf101f3_0 @ noarch
 importlib-metadata=8.7.1=pyhcf101f3_0 @ noarch
+jplephem=2.24=pyha4b2019_1 @ noarch
 json-stream-rs-tokenizer=0.5.1=py312hd04cf1f_0 @ linux-64
 json_stream=2.5.1=pyhd8ed1ab_0 @ noarch
 ld_impl_linux-64=2.46.1=default_hbd61a6d_102 @ linux-64
+libblas=3.11.0=8_h4a7cf45_openblas @ linux-64
+libcblas=3.11.0=8_h0358290_openblas @ linux-64
 libexpat=2.8.1=hecca717_1 @ linux-64
 libffi=3.5.2=h9ec8514_0 @ linux-64
 libgcc-ng=16.1.0=h69a702a_1 @ linux-64
 libgcc=16.1.0=ha9f2e26_1 @ linux-64
+libgfortran5=16.1.0=h79bb938_1 @ linux-64
+libgfortran=16.1.0=h69a702a_1 @ linux-64
 libgomp=16.1.0=he0feb66_1 @ linux-64
+liblapack=3.11.0=8_h47877c9_openblas @ linux-64
 liblzma=5.8.3=hb03c661_0 @ linux-64
 libnsl=2.0.1=hb9d3cd8_1 @ linux-64
+libopenblas=0.3.33=pthreads_h94d23a6_0 @ linux-64
 libsqlite=3.53.4=h0c1763c_0 @ linux-64
 libstdcxx=16.1.0=h934c35e_1 @ linux-64
 libuuid=2.42.2=h5347b49_0 @ linux-64
 libxcrypt=4.4.36=hd590300_1 @ linux-64
 libzlib=1.3.2=h25fd6f3_3 @ linux-64
 ncurses=6.6=hdb14827_0 @ linux-64
+numpy=2.5.1=py312h33ff503_0 @ linux-64
 ontology_sdk=0.1.0=py_0 @ noarch
 openssl=3.6.3=h35e630c_0 @ linux-64
 opentelemetry-api=1.43.0=pyhd8ed1ab_0 @ noarch
@@ -70,7 +78,9 @@ readline=8.3=h853b02a_0 @ linux-64
 requests=2.34.2=pyhcf101f3_0 @ noarch
 retrying=1.4.2=pyhe01879c_0 @ noarch
 setuptools=79.0.1=pyhff2d567_0 @ noarch
+sgp4=2.26=py312hd9148b4_0 @ linux-64
 six=1.17.0=pyhe01879c_1 @ noarch
+skyfield=1.54=pyhd8ed1ab_0 @ noarch
 sniffio=1.3.1=pyhd8ed1ab_2 @ noarch
 tk=8.6.13=noxft_hd70dff1_3 @ linux-64
 types-python-dateutil=2.9.0.20260716=pyhcf101f3_0 @ noarch
@@ -87,4 +97,4 @@ zipp=4.1.0=pyhcf101f3_0 @ noarch
 zstd=1.5.7=hb78ec9c_6 @ linux-64
 
 [Conda lock version]
-v2 - 28dd7686965fa67b86924731bc5abffdecb78c862ac406ad981d91962540f50d
+v2 - a1b1a1efeaba806195ad569d362eb741fe16393d1d8e3d238b6db23b9bd6c700
